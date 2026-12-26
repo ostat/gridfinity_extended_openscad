@@ -50,7 +50,6 @@ chamber_wall_thickness = [1.2, 1.2]; //0.1
 chamber_wall_headroom = 0;//0.1
 // Radius of the top of the chamber wall, -ve is ratio of top wall thickenss. (disabled for bent walls)
 chamber_wall_top_radius = 0; //0.1
-//Reduce the wall height by this amount
 vertical_chambers = 1;
 vertical_separator_bend_separation = 0;
 vertical_separator_bend_angle = 45;
